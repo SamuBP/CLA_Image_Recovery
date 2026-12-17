@@ -1,0 +1,16 @@
+image_id,image_size,mask_type,p_requested,p_observed,observed_pixels,empty_rows,empty_columns,seed,num_blocks,strength
+structured_aloe_vera,256,random,0.3,0.2988433837890625,19585,0,0,42,,
+structured_aloe_vera,256,random,0.5,0.49822998046875,32652,0,0,43,,
+structured_aloe_vera,256,random,0.7,0.69952392578125,45844,0,0,44,,
+structured_aloe_vera,256,block,0.3,0.30120849609375,19740,0,0,45,1,
+structured_aloe_vera,256,block,0.5,0.5001068115234375,32775,0,0,46,1,
+structured_aloe_vera,256,block,0.7,0.700927734375,45936,0,0,47,1,
+structured_aloe_vera,256,rows,0.3,0.30078125,19712,179,0,48,,
+structured_aloe_vera,256,rows,0.5,0.5,32768,128,0,49,,
+structured_aloe_vera,256,rows,0.7,0.69921875,45824,77,0,50,,
+structured_aloe_vera,256,columns,0.3,0.30078125,19712,0,179,51,,
+structured_aloe_vera,256,columns,0.5,0.5,32768,0,128,52,,
+structured_aloe_vera,256,columns,0.7,0.69921875,45824,0,77,53,,
+structured_aloe_vera,256,biased,0.3,0.3000030517578125,19661,0,0,54,,3.0
+structured_aloe_vera,256,biased,0.5,0.5,32768,0,0,55,,3.0
+structured_aloe_vera,256,biased,0.7,0.6999969482421875,45875,0,0,56,,3.0

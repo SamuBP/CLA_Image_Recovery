@@ -1,0 +1,10 @@
+image_id,category,image_size,r90,r95,r99
+smooth_green_hill,smooth,256,1,2,4
+smooth_mount_fuji,smooth,256,1,1,2
+smooth_surfer_beach,smooth,256,1,1,1
+structured_aloe_vera,structured,256,1,2,25
+structured_orange_tree,structured,256,13,29,78
+structured_soybeans,structured,256,1,7,28
+textured_desert,textured,256,1,11,49
+textured_water_bubbles,textured,256,1,14,63
+textured_wood_bark,textured,256,1,9,55
