@@ -58,10 +58,12 @@ Open the notebooks with a Jupyter-compatible frontend and select the kernel from
 | [04 — Noise and geometry](notebooks/04_noise_and_geometry.ipynb) | Geometry and Gaussian noise at fixed rank, with an unobserved-row example | `noise_and_geometry_runs.csv` |
 | [05 — Convergence and scaling](notebooks/05_convergence_and_scaling.ipynb) | SVD and random starts, residual and validation histories, and scaling from 64 × 64 to 512 × 512 | `convergence_runs.csv`, `convergence_history.csv`, `scaling_runs_64_to_512.csv` |
 
-## Main finding
+## Main findings
 
-Local interpolation had lower test error than validation-selected ALS in all 72 paired comparisons. Among 120 fixed-rank settings, only Mount Fuji with a single missing block at 70% requested coverage and rank 2 met the study's substantial-improvement criterion of at least a 10% median paired error reduction and wins in a majority of replicates. ALS won two of three replicates in that setting, and the median of the paired relative error reductions was 34.9%. Validation selected rank 10 for all three acquisitions in that setting, and interpolation beat rank-10 ALS in each one. [Rank and sampling study](notebooks/03_rank_and_sampling.ipynb)
+Local interpolation outperformed validation-selected ALS in all 72 paired comparisons. Among 120 fixed-rank configurations, ALS substantially outperformed interpolation only for Mount Fuji under block sampling, with 70% requested coverage and rank 2, achieving a median relative test error reduction of 34.9%.
+
+The results highlight the importance of spectral compressibility, sampling geometry, and target rank, as well as the trade-off between reconstruction accuracy and computational efficiency.
 
 ## Project report
 
-The project report will accompany the repository when complete. It will cover the mathematical formulation, the experimental design, and the interpretation and limitations of the results.
+The full project report, including the mathematical formulation, experimental design, and discussion of the results, is available in [Report_Image_Recovery.pdf](Report_Image_Recovery.pdf).
